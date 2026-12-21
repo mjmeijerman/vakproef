@@ -84,7 +84,7 @@ jobs:
       packages: write
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The default "docker" driver cannot export a layer cache at all, so a
       # docker-container builder is what makes any of the caching below possible.
@@ -331,7 +331,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The dev image runs as uid 1000 (the build arg every job passes) and its
       # entrypoint publishes Filament's CSS and JS into public/ only if that directory
       # is writable. A runner checks out as uid 1001, so public/ was read-only, the
@@ -396,7 +396,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The dev image runs as uid 1000 (the build arg every job passes) and its
       # entrypoint publishes Filament's CSS and JS into public/ only if that directory
       # is writable. A runner checks out as uid 1001, so public/ was read-only, the
@@ -489,7 +489,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       # The dev image runs as uid 1000 (the build arg every job passes) and its
       # entrypoint publishes Filament's CSS and JS into public/ only if that directory
       # is writable. A runner checks out as uid 1001, so public/ was read-only, the

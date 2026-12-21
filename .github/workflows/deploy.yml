@@ -147,7 +147,7 @@ jobs:
       name: vakproef2
       url: ${{ vars.APP_URL }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Deploy vakproef2 (staging)
         uses: ./.github/actions/deploy-instance
@@ -183,7 +183,7 @@ jobs:
       name: vakproef1
       url: ${{ vars.APP_URL }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Deploy vakproef1 (production)
         uses: ./.github/actions/deploy-instance
